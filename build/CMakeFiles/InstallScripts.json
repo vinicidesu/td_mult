@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/msys64/home/Kou/td_mult/build/cmake_install.cmake",
+		"C:/msys64/home/Kou/td_mult/build/server/cmake_install.cmake",
+		"C:/msys64/home/Kou/td_mult/build/client/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

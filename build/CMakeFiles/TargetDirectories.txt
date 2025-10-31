@@ -1,0 +1,8 @@
+C:/msys64/home/Kou/td_mult/build/CMakeFiles/edit_cache.dir
+C:/msys64/home/Kou/td_mult/build/CMakeFiles/rebuild_cache.dir
+C:/msys64/home/Kou/td_mult/build/server/CMakeFiles/td_server.dir
+C:/msys64/home/Kou/td_mult/build/server/CMakeFiles/edit_cache.dir
+C:/msys64/home/Kou/td_mult/build/server/CMakeFiles/rebuild_cache.dir
+C:/msys64/home/Kou/td_mult/build/client/CMakeFiles/td_client.dir
+C:/msys64/home/Kou/td_mult/build/client/CMakeFiles/edit_cache.dir
+C:/msys64/home/Kou/td_mult/build/client/CMakeFiles/rebuild_cache.dir
